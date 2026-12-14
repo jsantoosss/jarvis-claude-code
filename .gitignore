@@ -1,0 +1,8 @@
+.env
+*.env
+node_modules/
+sala-de-operacoes/dados-dashboard.js
+sala-de-operacoes/eventos.jsonl
+sala-de-operacoes/jarvis-conversa.jsonl
+*.backup*
+PENDENCIAS.md
